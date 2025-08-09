@@ -1,0 +1,7 @@
+C:\Users\alyssa\source\repos\LABORATORY 17\bin\Debug\LABORATORY 17.exe.config
+C:\Users\alyssa\source\repos\LABORATORY 17\bin\Debug\LABORATORY 17.exe
+C:\Users\alyssa\source\repos\LABORATORY 17\bin\Debug\LABORATORY 17.pdb
+C:\Users\alyssa\source\repos\LABORATORY 17\obj\Debug\LABORATORY 17.csproj.AssemblyReference.cache
+C:\Users\alyssa\source\repos\LABORATORY 17\obj\Debug\LABORATORY 17.csproj.CoreCompileInputs.cache
+C:\Users\alyssa\source\repos\LABORATORY 17\obj\Debug\LABORATORY 17.exe
+C:\Users\alyssa\source\repos\LABORATORY 17\obj\Debug\LABORATORY 17.pdb
